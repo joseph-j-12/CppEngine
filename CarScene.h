@@ -10,7 +10,7 @@ class CarScene : public GScene{
     // private:
     float terrain[128];// = {15,35,15,15,15,45, 65, 10, 55, 25, 55, 12, 45, 12, 15, 25};
     float terrainPointSpacing = 100;
-    int terrain_length = 128;
+    int terrain_length = 25;
     float bottomYPos = -250;
     float initialOffset = -300;
     int terrainStart = 0;

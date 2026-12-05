@@ -17,7 +17,7 @@ This is a 2D physics engine built around a scene–object–component architectu
 
 
 - A Scene owns and updates all physics objects
-- Each Physics Object has a transform and a list of components (colliders only as of now)
+- Each Physics Object has a transform and a list of components
 - A spatial hashing is used to speed up collision checks
 
 
